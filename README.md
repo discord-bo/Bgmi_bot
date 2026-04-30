@@ -1,0 +1,2 @@
+# Bgmi_bot
+Nop
